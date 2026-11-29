@@ -1,6 +1,6 @@
 # Jonathan Gruen · Personal Website
 
-Personal portfolio site for Jonathan Gruen, avionics electrical engineer, live at **https://jonathangruen.github.io**. It is a static site: plain HTML and CSS, with no build step, framework or dependencies. It is ready to host on GitHub Pages.
+Personal portfolio site for Jonathan Gruen, avionics electrical engineer, live at **https://jonathan-gruen.github.io**. It is a static site: plain HTML and CSS, with no build step, framework or dependencies. It is ready to host on GitHub Pages.
 
 ## Project structure
 
