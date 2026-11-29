@@ -8,7 +8,7 @@ Personal portfolio site for Jonathan Gruen, avionics electrical engineer, live a
 jonathangruen.github.io/
 ├── index.html       # Page content and markup
 ├── style.css        # All styles (colors, type, layout, responsive rules)
-├── JonathanGruenResume.pdf       # Your resume. Add this yourself (see below)
+├── resume.pdf       # Your résumé. Add this yourself (see below)
 └── README.md
 ```
 
