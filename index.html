@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="light">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jonathan Gruen · Avionics Engineering</title>
+<meta name="description" content="Jonathan Gruen, avionics electrical engineer leading flight-critical power and embedded hardware across aircraft and spacecraft programs.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://jonathangruen.github.io/">
+<meta property="og:title" content="Jonathan Gruen · Avionics Engineering">
+<meta property="og:description" content="Avionics electrical engineer leading flight-critical power and embedded hardware across aircraft and spacecraft programs.">
+<meta property="og:url" content="https://jonathangruen.github.io/">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<nav class="wrap nav" aria-label="Main">
+<a class="brand" href="#top">Jonathan Gruen</a>
+<div class="links">
+<a href="#leadership" class="hide">Leadership</a><a href="#programs">Programs</a><a href="#experience" class="hide-xs">Experience</a><a href="#contact" class="hide">Contact</a>
+<a class="btn sm" href="resume.pdf">Résumé</a>
+</div>
+</nav>
+</header>
+
+<main>
+<section id="top" class="wrap hero">
+<div>
+<p class="kicker">Avionics electrical engineering · Flight hardware</p>
+<h1>Leading flight-critical power and avionics hardware, from business jets to Dragon.</h1>
+<p class="lede">I'm an avionics electrical engineer who takes hardware from requirements through design, qualification and launch, and keeps design, systems, test and vendor teams moving together on schedule.</p>
+<div class="row"><a class="btn fill" href="#programs">View selected programs</a><a class="btn" href="#contact">Get in touch</a></div>
+<div class="creds"><span><b>SpaceX</b> · Avionics Hardware Engineer</span><span><b>Gogo Business Aviation</b> · Electrical Engineer III</span><span><b>CU Boulder</b> · B.S. Electrical Engineering</span></div>
+</div>
+<figure class="path">
+<picture>
+<source srcset="dragon-still.png" media="(prefers-reduced-motion: reduce)">
+<img src="dragon.gif" width="640" height="440" alt="Animated illustration of a crew capsule drifting in orbit above Earth, firing small thrusters.">
+</picture>
+<figcaption><b>From the ground to orbit.</b> The power and avionics behind crew and cargo spacecraft. <span>Original illustration.</span></figcaption>
+</figure>
+</section>
+
+<section class="impact" aria-label="Impact at a glance">
+<div class="wrap">
+<div class="m"><b>6+ years</b><span>Flight-critical hardware across aviation and space</span></div>
+<div class="m"><b>120 V</b><span>Dragon power backplane re-architecture</span></div>
+<div class="m"><b>DO-160 / 254</b><span>Led FAA certification for product lines</span></div>
+<div class="m"><b>12 layers</b><span>Multilayer rigid and rigid-flex boards led</span></div>
+</div>
+</section>
+
+<section id="leadership" class="wrap band">
+<h2 class="t">How I lead</h2>
+<p class="intro">Hands-on enough to probe a power rail in a hangar, and organized enough to land a qualification campaign against a launch manifest.</p>
+<div class="pillars">
+<div class="pillar"><h3>Technical ownership</h3><p>Responsible engineer for multi-board avionics assemblies; led Dragon Power Unit upgrades for a new vehicle configuration.</p></div>
+<div class="pillar"><h3>Cross-functional delivery</h3><p>Coordinate design, systems, test, vendors and launch-site teams; own test-rack and readiness schedules end to end.</p></div>
+<div class="pillar"><h3>Certification and quality</h3><p>Led DO-160 and DO-254 programs, qualification and acceptance testing, and FAA-witnessed demonstrations.</p></div>
+<div class="pillar"><h3>Developing engineers</h3><p>Mentored engineers on Linux-based validation and test practice; set clear net-level requirements for layout teams.</p></div>
+</div>
+</section>
+
+<section id="programs" class="alt band">
+<div class="wrap">
+<h2 class="t">Selected programs</h2>
+<p class="intro">Four engagements, each told as the problem, my approach and the outcome.</p>
+<div class="briefs">
+
+<article class="brief">
+<div class="side"><p class="org">SpaceX · 2025 to present</p><h3>Dragon Power Unit for the US Deorbit Vehicle</h3><p class="role">Hardware lead, power distribution</p></div>
+<div class="main">
+<div><h4>Challenge</h4><p>Adapt Dragon's primary power distribution system to a new vehicle configuration with higher-voltage operation and new thermal demands.</p></div>
+<div><h4>Approach</h4><p>Re-architected the interface and backplane for 120 V, ran connector trade studies, designed a 14-converter heater control card and verified converter stability and MPPT margin.</p></div>
+<div class="out"><h4>Outcome</h4><p>Drove the test-rack schedule for on-time DPU qualification testing; removed obsolete circuitry and improved margin against radiation effects in low Earth orbit.</p></div>
+</div>
+</article>
+
+<article class="brief">
+<div class="side"><p class="org">SpaceX · 2025 to present</p><h3>Vehicle Remote I/O box</h3><p class="role">Responsible engineer</p></div>
+<div class="main">
+<div><h4>Challenge</h4><p>A complex multi-board assembly (sensor, RTD, valve, pyro and CPU boards) needed more current capacity for additional Draco engines.</p></div>
+<div><h4>Approach</h4><p>Redesigned the backplane and interface, and replaced a 2005-era FPGA test fixture with a modern microcontroller-based design.</p></div>
+<div class="out"><h4>Outcome</h4><p>Higher current capacity for the new configuration, and significantly faster, more maintainable valve-board testing.</p></div>
+</div>
+</article>
+
+<article class="brief">
+<div class="side"><p class="org">Gogo Business Aviation</p><h3>X3 environmental controller</h3><p class="role">Design and project lead</p></div>
+<div class="main">
+<div><h4>Challenge</h4><p>Enable rapid 5G deployment on existing aircraft hardware with a ruggedized controller that meets aviation standards.</p></div>
+<div><h4>Approach</h4><p>Led requirements through fabrication; designed a low-ripple dual 60 W antenna supply and wrote DO-254 monitoring firmware with an RS-485 protocol.</p></div>
+<div class="out"><h4>Outcome</h4><p>Delivered from concept to an FAA-witnessed installation and certification on a private jet.</p></div>
+</div>
+</article>
+
+<article class="brief">
+<div class="side"><p class="org">Gogo Business Aviation</p><h3>Fleet reliability and certification</h3><p class="role">Certification lead, field investigation</p></div>
+<div class="main">
+<div><h4>Challenge</h4><p>Five unit failures in six months on one aircraft, and slow, manual DO-160 validation across product lines.</p></div>
+<div><h4>Approach</h4><p>Diagnosed startup ringing on site with an oscilloscope and redesigned the power front end for more hysteresis; wrote acceptance criteria and Bash/Python test automation.</p></div>
+<div class="out"><h4>Outcome</h4><p>Fix adopted in all future designs; automation saved hundreds of engineering hours in hardware validation.</p></div>
+</div>
+</article>
+
+</div>
+</div>
+</section>
+
+<section class="wrap band" id="record">
+<div class="exp" id="expertise">
+<h2 class="t gap">Expertise</h2>
+<div class="pillars">
+<div class="pillar"><h3>Power and hardware</h3><p>DC-DC conversion (buck, boost, buck-boost), stability analysis, connector selection, radiation-tolerant design, PCB architecture</p></div>
+<div class="pillar"><h3>Embedded</h3><p>Embedded C and C++, FreeRTOS, I²C, SPI, RS-485, BLE; Python, Bash and MATLAB for automation</p></div>
+<div class="pillar"><h3>Qualification</h3><p>DO-160, DO-254, acceptance and qualification testing, EMI, vibration and thermal campaigns</p></div>
+<div class="pillar"><h3>Tools</h3><p>Altium, KiCad, OrCAD, Allegro, LTspice, SIMPLIS, Bode 100, Ridley, ESU8 EMI receiver</p></div>
+</div>
+</div>
+<div class="experience" id="experience">
+<h2 class="t gap">Experience</h2>
+<div class="jobs">
+<div class="job"><p class="when">May 2025 – Present</p><div><h3>Avionics Hardware Engineer</h3><p class="co">SpaceX · Los Angeles, CA</p><ul><li>Hardware lead for Dragon Power Unit upgrades supporting the US Deorbit Vehicle.</li><li>Responsible engineer for the Vehicle Remote I/O box.</li><li>Ran O₂ sensor lifecycle, acceptance testing and launch readiness for a flight-critical cabin environmental monitor.</li></ul></div></div>
+<div class="job"><p class="when">Oct 2018 – Aug 2024</p><div><h3>Electrical Engineer I → III</h3><p class="co">Gogo Business Aviation · Broomfield, CO</p><ul><li>Led DO-160 and DO-254 certification and coordinated systems and certification teams with the FAA.</li><li>Designed power systems and Cortex-M firmware for aircraft modem environmental controllers.</li><li>Directed layout of rigid and rigid-flex boards up to 12 layers; mentored engineers on validation.</li></ul></div></div>
+<div class="job"><p class="when">Education</p><div><h3>B.S. Electrical Engineering</h3><p class="co">University of Colorado Boulder</p></div></div>
+</div>
+</div>
+</section>
+</main>
+
+<footer>
+<section id="contact" class="cta">
+<div class="wrap">
+<div><h2>Let's talk about your next program.</h2><p>Happy to connect about avionics, power electronics and flight hardware.</p></div>
+<div>
+<div class="row"><a class="btn fill" href="mailto:jgruen2@gmail.com">Email me</a><button class="btn" id="copy" type="button">Copy email</button><a class="btn" href="https://www.linkedin.com/in/jonathan-gruen">LinkedIn</a></div>
+<span class="em">jgruen2@gmail.com</span>
+<div class="note" id="copied" aria-live="polite"></div>
+</div>
+</div>
+</section>
+<div class="wrap fine"><span>© 2026 Jonathan Gruen</span><span>Los Angeles, CA</span></div>
+</footer>
+
+<script>
+{
+const out=document.getElementById('copied');
+document.getElementById('copy').addEventListener('click',async()=>{
+ try{await navigator.clipboard.writeText('jgruen2@gmail.com');out.textContent='Email copied'}catch(e){out.textContent='Copy failed; the address is shown above'}
+ setTimeout(()=>{out.textContent=''},2500);
+});
+}
+</script>
+</body>
+</html>
